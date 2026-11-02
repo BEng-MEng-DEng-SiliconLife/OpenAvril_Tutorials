@@ -76,16 +76,16 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
 [SUBJECT Delta   : C++       : Concurrrency Implementation: Core.](https://github.com/MCompSc-SoftwareEngineering/SubjectStream_The_High_Level_Hardware_Language/tree/main/SUBJECT_CandD__Concurrency_Theory_And_Implementation_Testing)
   
   - [LESSON 8: CLIB Left Hemisphore - Epicentre : Ubuntu Server Update].(https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore)
-    - TEMPLATE => (https://github.com/OpenAvril/OpenEpiCentre_BackEndUbuntu). **UNDER DEVELOPMENT**
+    - TEMPLATE => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore). **UNDER DEVELOPMENT**
     - Resource ECHO.
     - Implements: Resource ALPHA. 
     - Implements: Resource BRAVO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_MutexQue).
     - Implements: Resource DELTA. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_LaunchQue).
 
 ---
-[SUBJECT Echo    : Java      : Full Stack Development via Concurrrency; Core, Post-Process.](https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Client_Assembly)
+[SUBJECT Echo    : Java      : Full Stack Development via Concurrrency; Core, Post-Process.](https://github.com/OpenAvril/CFSD)
   
-  - [LESSON 9: Client Assembly](https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Client_Assembly)**UNDER DEVELOPMENT**
+  - [LESSON 9: Client Assembly](https://github.com/OpenAvril/CFSD/tree/main/Client_Assembly)**UNDER DEVELOPMENT**
     
     - TEMPLATE => https://github.com/OpenAvril/Concurrent-Full-Stack-Development **UNDER DEVELOPMENT**
     
@@ -101,7 +101,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
 
   - [LESSON 10: Server Assembly].(https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Server_Assembly)
 
-    - [TEMPLATE => https://github.com/OpenAvril/OpenCFSD_Java_Assembly/tree/main/Server_Assembly](https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Server_Assembly). **UNDER DEVELOPMENT**
+    - [TEMPLATE => https://github.com/OpenAvril/OpenCFSD_Java_Assembly/tree/main/Server_Assembly](https://github.com/OpenAvril/CFSD/tree/main/Server_Assembly). **UNDER DEVELOPMENT**
     
     - Prerequisite: SUBJECT Charlie & Delta: Concurrrency Theory and Implementation.
     
