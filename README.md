@@ -99,9 +99,9 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
   
   - **//todo Networing.**
 
-  - [LESSON 10: Server Assembly].(https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Server_Assembly)
+  - [LESSON 10: Server Assembly]([https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Server_Assembly](https://github.com/OpenAvril/CFSD/tree/main/Server_Assembly))
 
-    - [TEMPLATE => https://github.com/OpenAvril/OpenCFSD_Java_Assembly/tree/main/Server_Assembly](https://github.com/OpenAvril/CFSD/tree/main/Server_Assembly). **UNDER DEVELOPMENT**
+    - TEMPLATE => (https://github.com/OpenAvril/CFSD/tree/main/Server_Assembly). **UNDER DEVELOPMENT**
     
     - Prerequisite: SUBJECT Charlie & Delta: Concurrrency Theory and Implementation.
     
