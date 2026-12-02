@@ -24,7 +24,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     
     - Resource ALPHA.
 
-  - [LESSON 2: C++ - CLIB CustsomMutexQue For ThreadAccessIdAtDataClusterId.](https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_MutexQue).
+  - [LESSON 2: C++ - CLIB MutexQue.](https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_MutexQue).
     
     - Resource BRAVO.
    
@@ -54,7 +54,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
   
   - [LESSON 6: CLIB LaunchQue For ConcurrentThreadsAtEnds.](https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_LaunchQue)
     
-    - TEMPLATE => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_MutexQue).
+    - TEMPLATE => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_MutexQue).
     
     - Resource DELTA.
     
@@ -64,7 +64,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
    
     - Implements: Resource ALPHA.
    
-    - Implements: Resource BRAVO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_MutexQue).
+    - Implements: Resource BRAVO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_MutexQue).
    
     - Implements: Resource CHALRIE.
     
@@ -79,7 +79,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     - TEMPLATE => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore). **UNDER DEVELOPMENT**
     - Resource ECHO.
     - Implements: Resource ALPHA. 
-    - Implements: Resource BRAVO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_MutexQue).
+    - Implements: Resource BRAVO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_MutexQue).
     - Implements: Resource DELTA. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_LaunchQue).
 
 ---
