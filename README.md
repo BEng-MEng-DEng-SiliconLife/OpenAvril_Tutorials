@@ -52,7 +52,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
   
   - Prerequisite: SUBJECT Alpha: C++, Java - Introduction To High Level Hardware Language.
   
-  - [LESSON 6: CLIB LaunchQue For ConcurrentThreadsAtEnds.](https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_LaunchQue)
+  - [LESSON 6: CLIB LaunchQue For ConcurrentThreadsAtEnds.](https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue)
     
     - TEMPLATE => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_MutexQue).
     
@@ -68,7 +68,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
    
     - Implements: Resource CHALRIE.
     
-    - Implements: Resource DELTA. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_LaunchQue).
+    - Implements: Resource DELTA. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue).
     
     - Implements: Resource ECHO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore).
 
@@ -80,7 +80,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     - Resource ECHO.
     - Implements: Resource ALPHA. 
     - Implements: Resource BRAVO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_MutexQue).
-    - Implements: Resource DELTA. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_LaunchQue).
+    - Implements: Resource DELTA. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue).
 
 ---
 [SUBJECT Echo    : Java      : Full Stack Development via Concurrrency; Core, Post-Process.](https://github.com/OpenAvril/CFSD)
@@ -130,7 +130,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
 
 ---
 
-Copyright (c) 2026 King Brenton James Maddocks BEng(CompSys), Crown of Queensland the Commonwealth Empire.
+Copyright (c) 2026 King Brenton James Maddocks BEng(CompSys) - Emperor of Queensland to the King of the Commonwealth (echelon three).
 
 ---
 ---
