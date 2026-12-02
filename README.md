@@ -1,8 +1,11 @@
+**UNDER DEVELOPMENT**
+
 # ZINC (Zinc Insulate Neural Chip) silicon life open source resource package.
+
 ## Silicon Life Engineer.
 I extend to you an array of MIT packages for teaching the Silicon Life Engineer.
 
-The Silicon Life Project reverlates the field of digital electronics post epitome, which is what I bring after six year reduced hours. A master by coursework with five specialisation electives, I propose Convener of Masters of Engineering – Silicon Life Engineer - Major: Concurrent; Embedded control systems, Core, Post-process, Networking, Full stack development, System bussing., and Binary neural intelligence.
+The Silicon Life Project reverlates the field of digital electronics post epitome, which is what I bring after six year reduced hours. A master by coursework with five specialisation electives, I propose Convener of Masters of Engineering – Silicon Life Engineer - Major: Concurrent; Embedded control systems, Core Super-computing, Graphics Post-process, Networking, Full stack development, System bussing., and Binary neural intelligence.
 
 I am the sole trader entrepreneur that started The Silicon Life Architecture project. A template for Zinc Insulate Neural Chip design. a supercomputer on the modern server left hemisphore. Extendable to Concurrent Full Stack Development and Binary Neural Intelligence of all systems that input to output via algorithm.
 
@@ -125,7 +128,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     - TEMPLATE => (https://github.com/OpenAvril/Binary-Neural-Intelligence/tree/main/Task_Assembly). **UNDER DEVELOPMENT**
 
 ---
-[SUBJECT Giga    :           : Silicon Life Philosphy.]()
+[SUBJECT Giga    :           : Silicon Life Philosphy.]
 
 
 ---
