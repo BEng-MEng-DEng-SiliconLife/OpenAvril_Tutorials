@@ -48,7 +48,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     - Implemets: Resource CHALRIE.      
 
 ---
-[SUBJECT Charlie : C++       : Concurrrency Theory; Core, Post-Process.](https://github.com/MCompSc-SoftwareEngineering/SubjectStream_The_High_Level_Hardware_Language/tree/main/SUBJECT_CandD__Concurrency_Theory_And_Implementation_Testing)
+[SUBJECT Charlie : C++       : Concurrrency Theory; Core, Post-Process.]
   
   - Prerequisite: SUBJECT Alpha: C++, Java - Introduction To High Level Hardware Language.
   
@@ -60,7 +60,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     
     - Implements: Resource ALPHA.
       
-  - [LESSON 7: Java  - Simulation and Test-Benching](https://github.com/MProfEng-Electronics-SiliconLife/OpenAvril_Tutorials/tree/main/SUBJECT_CandD__Concurrency_Theory_And_Implementation_Testing/Lesson_8__Java__Simulation_and_TestBenching__OpenEpiCentre). **UNDER DEVELOPMENT**
+  - [LESSON 7: Java  - Simulation and Test-Benching](https://github.com/OpenAvril/slif/tree/main/server_assembly). **UNDER DEVELOPMENT**
    
     - Implements: Resource ALPHA.
    
@@ -73,7 +73,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
     - Implements: Resource ECHO. RESOURCE PROVIDED => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore).
 
 ---
-[SUBJECT Delta   : C++       : Concurrrency Implementation: Core.](https://github.com/MCompSc-SoftwareEngineering/SubjectStream_The_High_Level_Hardware_Language/tree/main/SUBJECT_CandD__Concurrency_Theory_And_Implementation_Testing)
+[SUBJECT Delta   : C++       : Concurrrency Implementation: Core.](https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore)
   
   - [LESSON 8: CLIB Left Hemisphore - Epicentre : Ubuntu Server Update].(https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore)
     - TEMPLATE => (https://github.com/OpenAvril/zinc/tree/main/CLIB_ZincNeuralChip/libs/CLIB_LeftHemishpore). **UNDER DEVELOPMENT**
@@ -99,7 +99,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
   
   - **//todo Networing.**
 
-  - [LESSON 10: Server Assembly]([https://github.com/OpenAvril/Concurrent-Full-Stack-Development/tree/main/Server_Assembly](https://github.com/OpenAvril/CFSD/tree/main/Server_Assembly))
+  - [LESSON 10: Server Assembly]([https://github.com/OpenAvril/slif/tree/main/server_assembly))
 
     - TEMPLATE => (https://github.com/OpenAvril/CFSD/tree/main/Server_Assembly). **UNDER DEVELOPMENT**
     
