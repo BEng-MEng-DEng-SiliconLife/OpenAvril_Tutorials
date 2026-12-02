@@ -88,7 +88,7 @@ Each subject and sub-level lesson are quite PROGRESSIVELY INTEGRATED into the th
 ---
 [SUBJECT Echo    : Java      : Full Stack Development via Concurrrency; Core, Post-Process.](https://github.com/OpenAvril/CFSD)
   
-  - [LESSON 9: Client Assembly](https://github.com/OpenAvril/CFSD/tree/main/Client_Assembly)**UNDER DEVELOPMENT**
+  - [LESSON 9: Client Assembly] **UNDER DEVELOPMENT**
     
     - TEMPLATE => https://github.com/OpenAvril/Concurrent-Full-Stack-Development **UNDER DEVELOPMENT**
     
